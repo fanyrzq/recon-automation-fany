@@ -1,0 +1,15 @@
+===================================
+[START] Recon started at Tue May 19 02:24:48 PM WIB 2026
+===================================
+[2026-05-19 14:24:48] Enumerating: uinsa.ac.id
+[2026-05-19 14:25:11] Enumerating: its.ac.id
+[2026-05-19 14:25:34] Enumerating: pens.ac.id
+[2026-05-19 14:26:12] Enumerating: gresikkab.go.id
+[2026-05-19 14:26:44] Enumerating: jatimprov.go.id
+[2026-05-19 14:27:11] Total unique subdomains: 7236
+[2026-05-19 14:27:11] Checking live hosts...
+===================================
+[DONE] Recon finished at Tue May 19 02:42:18 PM WIB 2026
+Unique subdomains : 7236
+Live hosts         : 1198
+===================================
